@@ -4,7 +4,7 @@ require("dotenv").config();
 
 // Port Number
 const port = 4000;
-const mongoUri = "mongodb+srv://admin:admin1234@b645-miranda.9rsgnb9.mongodb.net/MovieCatalogSystem";
+const mongoUri = MONGODB_URI;
 
 if (!mongoUri) {
    throw new Error("MONGODB_URI is required. Set it in your .env file.");
